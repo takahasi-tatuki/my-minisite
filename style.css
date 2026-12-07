@@ -30,3 +30,13 @@ footer {
   padding: 12px;
   margin-top: 30px;
 }
+h1 {
+  color: #245a9b;
+  font-size: 32px;
+}
+
+h2 {
+  color: #416b9b;
+  margin-top: 30px;
+  padding-bottom: 5px;
+}
